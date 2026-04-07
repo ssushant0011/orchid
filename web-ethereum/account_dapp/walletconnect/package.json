@@ -7,10 +7,10 @@
     "build": "npx webpack ./main.js"
   },
   "dependencies": {
-    "@walletconnect/ethereum-provider": "^2.16.1"
+    "@walletconnect/ethereum-provider": "^2.23.9"
   },
   "devDependencies": {
-    "webpack": "^5.94.0",
+    "webpack": "^5.105.4",
     "webpack-cli": "^5.1.4"
   }
 }
